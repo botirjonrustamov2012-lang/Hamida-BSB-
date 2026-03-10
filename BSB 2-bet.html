@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binolar Ma'lumotlari | Texnik Ko'rsatkichlar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --bg-dark: #1a1a1a;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --text-gray: #bdc3c7;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            padding: 20px 5%;
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        nav a.active, nav a:hover {
+            background: var(--primary-color);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        .table-container {
+            overflow-x: auto;
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th {
+            padding: 15px;
+            border-bottom: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            font-size: 0.95rem;
+        }
+
+        tr:hover {
+            background: rgba(255,255,255,0.03);
+        }
+        .info-section {
+            display: grid;
+            gap: 25px;
+        }
+
+        .info-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .info-card h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        .highlight-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .highlight-list li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .highlight-list li::before {
+            content: "•";
+            color: var(--primary-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .badge {
+            background: rgba(52, 152, 219, 0.2);
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            color: #5dade2;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Texnik Ko'rsatkichlar</h1>
+        <nav>
+            <ul>
+                <li><a href="BSB 1-bet.html">Asosiy</a></li>
+                <li><a href="#" class="active">Ma'lumotlar</a></li>
+                <li><a href="BSB 3-bet.html">Galereya</a></li>
+                <li><a href="BSB 4-bet.html">Registratsiya</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>🔝 Eng baland 6 ta bino jadvali</h2>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bino nomi</th>
+                        <th>Shahar / Davlat</th>
+                        <th>Balandligi (m)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Burj Xalifa</td><td>Dubay, BAA</td><td>828 m <span class="badge">Lider</span></td></tr>
+                    <tr><td>Merdeka 118</td><td>Kuala-Lumpur, Malayziya</td><td>679 m</td></tr>
+                    <tr><td>Shanxay minorasi</td><td>Shanxay, Xitoy</td><td>632 m</td></tr>
+                    <tr><td>Makkah Royal Clock Tower</td><td>Makka, Saudiya Arabistoni</td><td>601 m</td></tr>
+                    <tr><td>Ping An Finance Center</td><td>Shenjen, Xitoy</td><td>599.1 m</td></tr>
+                    <tr><td>Lotte World Tower</td><td>Seoul, Janubiy Koreya</td><td>554.5 m</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="info-section">
+            <div class="info-card">
+                <h3>🌍 Dunyo Poygasi (2026)</h3>
+                <ul class="highlight-list">
+                    <li><strong>Burj Khalifa:</strong> 163 qavatli muhandislik mo'jizasi.</li>
+                    <li><strong>Merdeka 118:</strong> Noodatiy dizayn va futuristik shpil.</li>
+                    <li><strong>Shanxay minorasi:</strong> Eng tezkor liftlar (20.5 m/s).</li>
+                </ul>
+                <p style="font-size: 0.9rem; color: var(--text-gray); margin-top: 15px;">
+                    <i>Qiziq fakt: Saudiya Arabistonidagi Jeddah Tower 1 km lik dovonni zabt etishi kutilmoqda.</i>
+                </p>
+            </div>
+
+            <div class="info-card" style="border-left-color: #2ecc71;">
+                <h3 style="color: #2ecc71;">🇺🇿 O'zbekistonning yangi qiyofasi</h3>
+                <p>O'zbekistonda ham zamonaviy osmonoparlar davri boshlandi:</p>
+                <ul class="highlight-list">
+                    <li><strong>Nest One (Toshkent):</strong> 266,5 metr, 51 qavat.</li>
+                    <li><strong>Tashkent City:</strong> Markaziy Osiyodagi eng yirik biznes xablardan biri.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
